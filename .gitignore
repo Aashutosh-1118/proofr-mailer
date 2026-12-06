@@ -4,3 +4,4 @@ __pycache__/
 backend/mailer.db
 node_modules/
 .venv/
+data/email_results.csv
