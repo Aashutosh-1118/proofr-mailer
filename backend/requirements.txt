@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+dnspython
+python-dotenv
+# optional, for embedding based matching later:
+# sentence-transformers
